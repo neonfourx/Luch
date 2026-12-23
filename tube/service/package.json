@@ -1,0 +1,8 @@
+{
+  "name": "tv.local.luch.link",
+  "version": "0.7.1",
+  "main": "main.js",
+  "dependencies": {
+    "https-proxy-agent": "5.0.1"
+  }
+}

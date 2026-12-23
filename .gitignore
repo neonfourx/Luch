@@ -1,0 +1,12 @@
+.DS_Store
+dist/
+*.ipk
+node_modules/
+.env
+.env.*
+*.key
+*.p12
+*.pfx
+*.log
+*.local.js
+novacom-devices.json

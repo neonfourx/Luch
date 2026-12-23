@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-labelledby="name">
+<title id="name">Луч • Видео на LG webOS • 0.7.1</title>
+<defs>
+ <linearGradient id="ink" x2="1" y2=".3"><stop stop-color="#101115"/><stop offset=".6" stop-color="#1a151e"/><stop offset="1" stop-color="#351420"/></linearGradient>
+ <linearGradient id="ray"><stop stop-color="#ff2645"/><stop offset="1" stop-color="#ff6539" stop-opacity=".05"/></linearGradient>
+ <linearGradient id="key" x2=".8" y2="1"><stop stop-color="#ff603a"/><stop offset="1" stop-color="#f30843"/></linearGradient>
+ <clipPath id="frame"><rect width="1200" height="256" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="1200" height="256" fill="url(#ink)"/>
+ <path d="M624 129L1200 -160V419Z" fill="url(#ray)" opacity=".34"/>
+ <path d="M624 129L1200 0V260Z" fill="url(#ray)" opacity=".6"/>
+ <path d="M624 129L1200 88V170Z" fill="url(#ray)"/>
+ <circle cx="624" cy="129" r="6" fill="#ffb38b"/>
+ <rect x="64" y="58" width="140" height="140" rx="42" fill="url(#key)"/>
+ <path d="M115 91L171 128 115 165Z" fill="white"/>
+ <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+  <text x="240" y="142" font-size="102" font-weight="700" letter-spacing="-4">Луч</text>
+  <text x="245" y="189" font-size="27" fill="#ece7ed">Видео на LG webOS</text>
+  <rect x="965" y="97" width="178" height="64" rx="32" fill="#180e18" stroke="#ff8d8e" stroke-opacity=".65"/>
+  <text x="1054" y="139" text-anchor="middle" font-size="28" font-weight="bold" letter-spacing="2">v0.7.1</text>
+ </g>
+</g>
+</svg>

@@ -1,0 +1,50 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Луч</title>
+<link rel="stylesheet" href="style.css">
+<header><svg class="brand" viewBox="0 0 84 58" aria-hidden="true"><rect width="84" height="58" rx="16" fill="#ff0033"/><path d="M34 14L60 29 34 44Z" fill="white"/></svg><strong>YouTube</strong><em>Луч</em><span id="state">YouTube  /  ТВ</span><span id="connection">Нет подключения</span></header>
+<div id="msg" role="status"></div>
+<section id="welcome" hidden><div class="loader"></div><h1 id="greeting">Открываем видео…</h1><p id="statusLine">Подождите немного. Всё подключится само.</p><div id="progress" hidden><div id="fill"></div></div><button id="chooseOffline" hidden>Локации</button><button id="again" hidden>Попробовать снова</button></section>
+<section id="guide" hidden><h1>Как смотреть</h1><p><b>Стрелки</b> — выберите видео. Нажмите <b>OK</b>, затем «Смотреть».</p><p><b>OK</b> — пауза и продолжение.</p><p><b>← →</b> — назад или вперёд на 10 секунд.<br><b>↑ ↓</b> — на минуту вперёд или назад.</p><p><b>Назад</b> — вернуться к выбору видео.</p><p><b>Локации</b> — «Луч» сам ищет быструю связь. Вы можете выбрать другую до выхода из приложения.</p><button id="guideBack">Всё понятно</button></section>
+<section id="setup" hidden>
+<small>ПРОФИЛЬ ПОДКЛЮЧЕНИЯ</small>
+<h1>Серверы подписки</h1>
+<p id="note">Вставьте ссылку подписки, JSON из Happ или vless://</p>
+<textarea id="raw" spellcheck="false" placeholder="Ссылка или профиль"></textarea>
+<div><button id="go">Локации</button><button id="save">Сохранить и выбрать</button><button id="forget">Забыть</button></div>
+<p class="dim">Сохранённый ключ хранится на телевизоре без шифрования.<br>Для разового подключения выберите «Локации».</p>
+</section>
+<main id="locations" hidden>
+<nav><button id="test">Проверить видео</button><button id="refresh">Обновить подписку</button><button id="back">К профилю</button><button id="resume" hidden>Вернуться к видео</button><span id="stamp"></span></nav>
+<p>← Проверить видео через этот сервер     ·     OK Подключиться     ·     → Измерить TCP-пинг</p>
+<div id="servers"></div>
+</main>
+<main id="regions" hidden>
+ <aside>
+  <h1>Локации</h1>
+  <p id="regionCount"></p>
+  <button id="fastest">Автовыбор</button>
+  <button id="checkAll">Проверить пинг всех</button>
+  <button id="reloadPlaces">Обновить список</button>
+  <button id="toVideos">К видео</button>
+  <p>Чем меньше <b>мс</b>, тем быстрее отвечает YouTube.</p>
+  <p>Ваш выбор действует до выхода. При запуске включится автовыбор.</p>
+ </aside>
+ <div id="board">
+  <div id="regionNote" role="status"></div>
+  <div id="regionGrid"></div>
+  <div id="scrollHint">↑ ↓   Листать список　 ·　 OK   Выбрать　 ·　 Назад   К видео</div>
+ </div>
+</main>
+<main id="home" hidden>
+<nav><button id="feed">Для вас</button><button id="network">Серверы</button><button id="history">История на ТВ</button><button id="later">Смотреть позже</button><button id="account">Google</button><button id="places" hidden>Локации</button><button id="help" hidden>Как смотреть</button><button id="off">Отключить</button></nav>
+<div id="searchBox"><input id="q" placeholder="Поиск на YouTube"><button id="find">Найти</button></div>
+<div id="picks"></div><h3 id="heading"></h3><article id="grid"></article>
+</main>
+<section id="detail" hidden><img id="cover"><small id="author"></small><h2 id="title"></h2><button id="watch">Смотреть</button><button id="quality">До 1080p</button><button id="auto">Подобрать сервер</button><button id="bookmark">В список</button><button id="switch">Серверы</button><button id="morePlaces" hidden>Локации</button><button id="return">Назад</button>
+<p class="dim">Подбор проверит до 12 других серверов за раз.<br>Через выбранный сервер  ·  OK — пауза  ·  ← → 10 с  ·  ↑ ↓ 1 мин  ·  Назад — закрыть</p></section>
+<section id="google" hidden><small>АККАУНТ GOOGLE</small><h2>Ваша библиотека</h2>
+<p id="instructions">Разрешите чтение библиотеки на странице Google с телефона. Пароль на телевизоре не нужен.</p>
+<div id="signedOut"><button id="signin">Получить код</button></div>
+<div id="signedIn" hidden><button id="channels">Подписки</button><button id="likes">Понравившиеся</button><button id="logout">Выйти</button></div>
+<button id="cancel">Назад</button></section>
+<video id="player" hidden controls></video><div id="resolution" hidden></div><div id="seekTime" hidden></div>
+<script src="oauth.js"></script><script src="dash.js"></script><script src="app.js"></script><script src="latency.js"></script><script src="family.js"></script><script src="provision.js"></script></html>

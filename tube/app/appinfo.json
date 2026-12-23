@@ -1,0 +1,13 @@
+{
+  "id": "tv.local.luch",
+  "version": "0.7.1",
+  "vendor": "Local",
+  "type": "web",
+  "main": "index.html",
+  "title": "Луч",
+  "icon": "icon.png",
+  "iconColor": "#0f0f0f",
+  "largeIcon": "large.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}
